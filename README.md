@@ -74,6 +74,7 @@ Awesome paper list and repos of the paper [A survey of embodied world models](ht
 - **RoboScape**: RoboScape: Physics-informed Embodied World Model. **`arXiv 2025`** [[Paper](https://arxiv.org/pdf/2506.23135)] [[Code](https://github.com/tsinghua-fib-lab/RoboScape)]
 - **TesserAct**: TesserAct: learning 4D embodied world models. **`arXiv 2025`** [[Paper](https://arxiv.org/pdf/2504.20995)] [[Code](https://github.com/UMass-Embodied-AGI/TesserAct)] [[Website](https://tesseractworld.github.io)]
 ### Video-action Joint Training
+- **ST-WAM**: ST-WAM: Semantic-Temporal World Action Model for Robust Manipulation under Visual Distribution Shifts. **`arXiv 2026`** [[Paper](https://arxiv.org/pdf/2607.28993)] [[Code](https://github.com/Thu-WangMX/ST-WAM-Semantic-Temporal-World-Action-Model)] [[Website](https://thu-wangmx.github.io/st-wam/)]
 - **HMA**: Learning Real-World Action-Video Dynamics with Heterogeneous Masked Autoregression. **`arXiv 2025`** [[Paper](https://arxiv.org/pdf/2502.04296)] [[Code](https://github.com/liruiw/HMA)] [[Website](https://liruiw.github.io/hma/)]
 - **UVA**: Unified video action model. **`RSS 2025`** [[Paper](https://arxiv.org/pdf/2503.00200)] [[Code](https://github.com/ShuangLI59/unified_video_action)] [[Website](https://unified-video-action-model.github.io)]
 - **WorldVLA**: WorldVLA: Towards Autoregressive Action World Model. **`DAMO 2025`** [[Paper](https://arxiv.org/pdf/2506.21539?)] [[Code](https://github.com/alibaba-damo-academy/WorldVLA)] 
