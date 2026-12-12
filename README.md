@@ -125,6 +125,7 @@ Awesome paper list and repos of the paper [A survey of embodied world models](ht
 - **EWM**: Evaluating Robot Policies in a World Model, **`arXiv 2025`** [[Paper]](https://arxiv.org/abs/2506.00613)
 - **WorldEval**: World Model as Real-World Robot Policies Evaluator. **`arXiv 2025`** [[Paper](https://arxiv.org/pdf/2505.19017)] [[Code](https://github.com/liyaxuanliyaxuan/Worldeval)] [[Website](https://worldeval.github.io/)]
 - **RoboScape**: Physics-informed Embodied World Model. **`arXiv 2025`** [[Paper](https://arxiv.org/pdf/2506.23135)] [[Code](https://github.com/tsinghua-fib-lab/RoboScape)]
+- **Modo**: Modo: An Open Simulator for Checking Whether Robot World Models Rank Policies Like Physics. **`GitHub 2026`** [[Code](https://github.com/CLICKPCLICK/modo-sim)] [[Website](https://huggingface.co/spaces/clickpclick/modo-pusht-env)]
 
 ### Data Scaling in Downstream Policy Model
 - **DreamGen**: Unlocking Generalization in Robot Learning through Neural Trajectories **`arXiv 2025`** [[Paper](https://arxiv.org/abs/2505.12705)] [[Code](http://github.com/nvidia/GR00T-dreams)] [[Website](https://research.nvidia.com/labs/gear/dreamgen/)]
